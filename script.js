@@ -4,9 +4,10 @@ const files = [
   {s:'11.jpg',t:'img'},{s:'12.jpg',t:'img'},{s:'13.jpg',t:'img'},{s:'14.jpg',t:'img'},{s:'15.jpg',t:'img'},
   {s:'16.jpg',t:'img'},{s:'17.jpg',t:'img'},{s:'18.jpg',t:'img'},{s:'19.jpg',t:'img'},{s:'20.jpg',t:'img'},
   {s:'21.jpg',t:'img'},{s:'21.2.jpg',t:'img'},{s:'23.jpg',t:'img'},{s:'23.3.jpg',t:'img'},{s:'23.4.jpg',t:'img'},
-  {s:'video.mp4',t:'vid'}
+  {s:'0.0.jpg',t:'img'},{s:'1.1.jpg',t:'img'},{s:'2.2.jpg',t:'img'},{s:'3.3.jpg',t:'img'},{s:'4.4.jpg',t:'img'},
+  {s:'5.5.jpg',t:'img'},{s:'6.6.jpg',t:'img'},{s:'7.7.jpg',t:'img'},{s:'8.8.jpg',t:'img'},{s:'10.1.jpg',t:'img'},
+  {s:'11.2.jpg',t:'img'},{s:'video.mp4',t:'vid'},{s:'9.9.mp4',t:'vid'}
 ];
-
 const aud = document.getElementById('aud'), pBtn = document.getElementById('pBtn'), vn = document.getElementById('vn');
 pBtn.onclick = () => {
   if (aud.paused) { aud.play(); pBtn.textContent = 'Пауза'; vn.classList.add('play'); }
